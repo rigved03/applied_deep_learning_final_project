@@ -1,5 +1,1 @@
-Dall-e Lab
-
-https://openai.com/index/dall-e/
-
-https://github.com/openai/openai-cookbook/blob/main/examples/dalle/Image_generations_edits_and_variations_with_DALL-E.ipynb
+Leveraged DALL-E to generate images of soccer shoe designs, based on a theme of Manchester United Football Club, in a retro 60's style.
